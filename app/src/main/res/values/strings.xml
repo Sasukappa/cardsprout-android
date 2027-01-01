@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CardSprout</string>
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="continue_button">Continue</string>
+    <string name="delete">Delete</string>
+    <string name="save">Save</string>
+    <string name="expanded">Expanded</string>
+    <string name="collapsed">Collapsed</string>
+
+    <string name="today">Today</string>
+    <string name="points_of_goal">%1$d of %2$d points</string>
+    <plurals name="points_left">
+        <item quantity="one">%d point to go</item>
+        <item quantity="other">%d points to go</item>
+    </plurals>
+    <string name="goal_reached">Daily goal reached</string>
+    <string name="day_streak">%d-day streak</string>
+
+    <string name="decks">Decks</string>
+    <string name="no_words">No words yet</string>
+    <string name="due_count">%d due</string>
+    <plurals name="words_learned">
+        <item quantity="one">Learned %1$d of %2$d word</item>
+        <item quantity="other">Learned %1$d of %2$d words</item>
+    </plurals>
+    <string name="percent">%d%%</string>
+
+    <plurals name="review_words">
+        <item quantity="one">Review %d word</item>
+        <item quantity="other">Review %d words</item>
+    </plurals>
+    <plurals name="learn_words">
+        <item quantity="one">Learn %d word</item>
+        <item quantity="other">Learn %d words</item>
+    </plurals>
+    <string name="nothing_to_review">Nothing to review now</string>
+    <string name="practice_options">Practice options</string>
+    <string name="practice">Practice</string>
+    <string name="practice_anyway">Practice anyway</string>
+    <string name="speed_review">Speed review</string>
+    <string name="practice_explanation">Practice and speed review never change your review dates.</string>
+
+    <string name="words">Words</string>
+    <string name="new_word_status">New</string>
+    <string name="growth">Growth %1$d of %2$d</string>
+    <string name="short_growth">%1$d of %2$d</string>
+    <string name="fully_grown">Fully grown</string>
+    <string name="ready_to_review">Ready to review</string>
+    <string name="ready">Ready</string>
+    <plurals name="next_review_in_hours">
+        <item quantity="one">Next review in %d hour</item>
+        <item quantity="other">Next review in %d hours</item>
+    </plurals>
+    <plurals name="next_review_in_days">
+        <item quantity="one">Next review in %d day</item>
+        <item quantity="other">Next review in %d days</item>
+    </plurals>
+    <plurals name="in_hours">
+        <item quantity="one">In %d hour</item>
+        <item quantity="other">In %d hours</item>
+    </plurals>
+    <plurals name="in_days">
+        <item quantity="one">In %d day</item>
+        <item quantity="other">In %d days</item>
+    </plurals>
+
+    <string name="new_deck">New deck</string>
+    <string name="edit_deck">Edit deck</string>
+    <string name="deck_name">Deck name</string>
+    <string name="deck_name_used">You already have a deck with this name</string>
+    <string name="deck_language">Language to learn</string>
+    <string name="delete_deck">Delete deck</string>
+    <string name="delete_deck_question">Delete %s?</string>
+    <string name="delete_deck_warning">This also deletes its words and your progress on them.</string>
+    <string name="add_word">Add word</string>
+    <string name="edit_word">Edit word</string>
+    <string name="delete_word">Delete word</string>
+    <string name="word_in_language">Word in %s</string>
+    <string name="word_used">This deck already has this word</string>
+    <string name="meaning">Meaning</string>
+    <string name="words_in_deck">Words in this deck: %d</string>
+
+    <string name="pick_the_word">Pick the %s word</string>
+    <string name="type_the_word">Type the %s word</string>
+    <string name="typed_answer_label">%1$s in %2$s</string>
+    <string name="check_button">Check</string>
+    <string name="do_not_know_button">I don\'t know</string>
+    <string name="right_answer">Correct</string>
+    <string name="almost_right_answer">Almost</string>
+    <string name="wrong_answer">Wrong</string>
+    <string name="time_is_up">Time is up</string>
+    <plurals name="lives_left">
+        <item quantity="one">%d life left</item>
+        <item quantity="other">%d lives left</item>
+    </plurals>
+    <string name="session_finished">Session finished</string>
+    <string name="no_lives_left">No lives left</string>
+    <plurals name="right_answers">
+        <item quantity="one">%1$d of %2$d answer right</item>
+        <item quantity="other">%1$d of %2$d answers right</item>
+    </plurals>
+    <string name="points_earned">Points earned: %d</string>
+
+    <string name="play_word">Play the word</string>
+    <string name="turn_sound_on">Turn sound on</string>
+    <string name="turn_sound_off">Turn sound off</string>
+    <string name="no_voice">No offline %s voice on this phone. You can add one in Android\'s text-to-speech settings.</string>
+
+    <string name="settings">Settings</string>
+    <string name="daily_goal">Daily goal</string>
+    <string name="daily_goal_explanation">Points to earn each day. Reaching the goal keeps your streak going.</string>
+    <string name="theme">Theme</string>
+    <string name="theme_system">Same as phone</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="backup">Backup</string>
+    <string name="backup_explanation">Saves your decks, progress and streak in a JSON file. Importing adds what is missing and never removes words or progress.</string>
+    <string name="export">Export</string>
+    <string name="import_file">Import</string>
+    <string name="exported">Backup saved</string>
+    <string name="export_failed">The file could not be saved</string>
+    <string name="imported">Imported decks: %1$d, words: %2$d</string>
+    <string name="import_failed">This file could not be imported</string>
+</resources>
